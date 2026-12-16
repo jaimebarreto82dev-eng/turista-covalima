@@ -18,16 +18,14 @@ Atualmente só existe o favicon. Os espaços reservados do site estão identific
 
 | Tipo | Caminho esperado |
 | --- | --- |
-| Login Android | `assets/images/screenshots/android-login.png` |
-| Home Screen | `assets/images/screenshots/android-home.png` |
-| Lista Fatin Turizmu | `assets/images/screenshots/android-lista.png` |
-| Detallu Fatin Turizmu | `assets/images/screenshots/android-detallu.png` |
-| Mapa no Rota | `assets/images/screenshots/android-mapa.png` |
-| Akomodasaun | `assets/images/screenshots/android-akomodasaun.png` |
-| Merkadu | `assets/images/screenshots/android-merkadu.png` |
-| Lian Haat | `assets/images/screenshots/android-lian.png` |
-| Login Web Admin | `assets/images/screenshots/admin-login.png` |
-| Dashboard Web Admin | `assets/images/screenshots/admin-dashboard.png` |
+| Login Android | `assets/images/screenshots/v103-app-login.jpg` |
+| Home Screen | `assets/images/screenshots/v103-app-home.jpg` |
+| Kategoria · Merkadu Ohin | `assets/images/screenshots/v103-app-home-2.jpg` |
+| Lista Fatin Turizmu | `assets/images/screenshots/v103-app-lista.jpg` |
+| Mapa Turizmu | `assets/images/screenshots/v103-app-mapa.jpg` |
+| Perfil · Favoritu | `assets/images/screenshots/v103-app-perfil.jpg` |
+| Login Web Admin | `assets/images/screenshots/v103-admin-login.jpg` |
+| Dashboard Web Admin | `assets/images/screenshots/v103-admin-dashboard.jpg` |
 | Retrato formal | `assets/images/developer/jaime-profile.jpg` |
 | Demonstração da aplicação | `assets/images/developer/jaime-app-demo.jpg` |
 
