@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jaimebarreto82dev-eng/turista-covalima/releases/download/v1.0.5/Turista_CovaLima_v1.0.5.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.5-2D6A4F?style=for-the-badge&logo=android&logoColor=white" alt="Download APK v1.0.5"></a>
+  <a href="https://github.com/jaimebarreto82dev-eng/turista-covalima/releases/download/v1.0.6/Turista_CovaLima_v1.0.6.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.6-2D6A4F?style=for-the-badge&logo=android&logoColor=white" alt="Download APK v1.0.6"></a>
   <a href="https://jaimebarreto82dev-eng.github.io/turista-covalima/"><img src="https://img.shields.io/badge/Website-Haree_/_Visit-1B4332?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
 </p>
 
