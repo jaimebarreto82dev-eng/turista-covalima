@@ -1,50 +1,79 @@
-# Turista Cova-Lima
+<h1 align="center">🌴 Turista Cova-Lima</h1>
 
-Landing page estática do projeto académico Turista Cova-Lima (2026), desenvolvido por Jaime Barreto no Institute of Business (IOB), Timor-Leste. Apresenta a aplicação Android e o sistema Web Admin do projeto.
+<p align="center">
+  <b>App turizmu Android ba Munisípiu Cova-Lima, Timor-Leste 🇹🇱</b><br>
+  <i>Android tourism app for Cova-Lima Municipality, Timor-Leste</i>
+</p>
 
-## Pré-visualização local
+<p align="center">
+  <a href="https://github.com/jaimebarreto82dev-eng/turista-covalima/releases/download/v1.0.3/Turista_CovaLima_v1.0.3.apk"><img src="https://img.shields.io/badge/Download_APK-v1.0.3-2D6A4F?style=for-the-badge&logo=android&logoColor=white" alt="Download APK v1.0.3"></a>
+  <a href="https://jaimebarreto82dev-eng.github.io/turista-covalima/"><img src="https://img.shields.io/badge/Website-Haree_/_Visit-1B4332?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+</p>
 
-Na raiz do repositório:
+<p align="center">
+  <img src="assets/images/screenshots/v103-app-home.jpg" width="200" alt="Home">
+  <img src="assets/images/screenshots/v103-app-mapa.jpg" width="200" alt="Mapa">
+  <img src="assets/images/screenshots/v103-app-lista.jpg" width="200" alt="Lista fatin">
+  <img src="assets/images/screenshots/v103-app-perfil.jpg" width="200" alt="Perfil">
+</p>
 
-```bash
-python3 -m http.server 8000
-```
+<details open>
+<summary><b>🇹🇱 Tetum</b></summary>
+<br>
 
-Abra `http://localhost:8000/`. Não há dependências ou etapa de build. Os caminhos dos assets são relativos para funcionar sob `/turista-covalima/` no GitHub Pages.
+**Turista Cova-Lima** mak projetu akadémiku (monografia) ba Lisensiatura Técnica Informática iha **Institute of Business (IOB)**, Dili. App ne'e ajuda turista no komunidade atu hetan fatin turizmu, merkadu no akomodasaun iha Cova-Lima.
 
-## Imagens reais pendentes
+**Funsionalidade:**
 
-Atualmente só existe o favicon. Os espaços reservados do site estão identificados como tal. Coloque os ficheiros reais nestes locais:
+- 🗺️ Mapa ho fatin turizmu, no rota ba kareta ka la'o-ain
+- 📍 Lista fatin tuir kategoria, ho foto no deskrisaun
+- 🛒 Merkadu ne'ebé loke ohin
+- 🏨 Informasaun akomodasaun
+- ❤️ Favoritu no marka fatin ne'ebé vizita ona
+- 🔔 Notifikasaun (Firebase)
+- 🌐 Lian 4: Tetum, English, Indonézia, Portugés
 
-| Tipo | Caminho esperado |
-| --- | --- |
-| Login Android | `assets/images/screenshots/v103-app-login.jpg` |
-| Home Screen | `assets/images/screenshots/v103-app-home.jpg` |
-| Kategoria · Merkadu Ohin | `assets/images/screenshots/v103-app-home-2.jpg` |
-| Lista Fatin Turizmu | `assets/images/screenshots/v103-app-lista.jpg` |
-| Mapa Turizmu | `assets/images/screenshots/v103-app-mapa.jpg` |
-| Perfil · Favoritu | `assets/images/screenshots/v103-app-perfil.jpg` |
-| Login Web Admin | `assets/images/screenshots/v103-admin-login.jpg` |
-| Dashboard Web Admin | `assets/images/screenshots/v103-admin-dashboard.jpg` |
-| Retrato formal | `assets/images/developer/jaime-profile.jpg` |
-| Demonstração da aplicação | `assets/images/developer/jaime-app-demo.jpg` |
+**Oinsa instala:** download APK husi butaun iha leten, loke file, no permite instalasaun husi fonte seluk se telemóvel husu.
 
-Quando os ficheiros com estes nomes forem adicionados, o JavaScript carrega-os automaticamente e substitui os placeholders. Capturas Android e Web Admin podem ser ampliadas com clique, Enter ou Espaço; Escape fecha a imagem e devolve o foco. As imagens fora do ecrã são carregadas à medida que o utilizador se aproxima delas. A captura `android-home.png` também aparece no hero.
+</details>
 
-Não publique capturas que mostrem credenciais ou dados privados. Preserve as proporções originais; para desempenho, use cópias otimizadas quando apropriado. A ilustração de natureza do hero permanece conceitual e está identificada como tal.
+<details>
+<summary><b>🇬🇧 English</b></summary>
+<br>
 
-## SEO e publicação
+**Turista Cova-Lima** is an academic project (final thesis) for the Informatics degree (Técnica Informática) at the **Institute of Business (IOB)**, Dili. The app helps visitors and locals find tourist spots, markets and accommodation in Cova-Lima.
 
-`sitemap.xml` aponta para a página pública. Um `robots.txt` dentro de um projeto GitHub Pages é acessível pelo caminho do projeto, mas os motores de busca consultam normalmente apenas o `robots.txt` na raiz do domínio; o sitemap pode ser submetido diretamente no Search Console.
+**Features:**
 
-O ficheiro `google68fa8fba2040a4d4.html` deve permanecer intacto. O APK é distribuído pelo link Google Drive em `index.html`; não há listagem na Play Store. `index.html.backup` e `.aws` são ficheiros não rastreados fora do escopo; não os adicione ao Git.
+- 🗺️ Map of tourist spots, with driving or walking routes
+- 📍 Places listed by category, with photos and descriptions
+- 🛒 Markets open today
+- 🏨 Accommodation information
+- ❤️ Favourites and visited places
+- 🔔 Notifications (Firebase)
+- 🌐 4 languages: Tetum, English, Indonesian, Portuguese
 
-Para rever alterações localmente:
+**How to install:** download the APK with the button above, open the file, and allow installing from other sources if your phone asks.
 
-```bash
-git status --short
-git diff --check
-git diff -- index.html README.md
-```
+</details>
 
-Faça commit, push e publicação apenas após aprovação explícita.
+### 🛠️ Teknolojia · Technology
+
+| Parte · Part | Teknolojia · Technology |
+|---|---|
+| App Android | Flutter · Dart · OpenStreetMap · OSRM |
+| Web Admin | Laravel · PHP · MySQL |
+| Servidór · Server | Ubuntu · AWS Lightsail |
+| Notifikasaun · Notifications | Firebase Cloud Messaging |
+
+### 💻 Web Admin
+
+<p align="center">
+  <img src="assets/images/screenshots/v103-admin-dashboard.jpg" width="640" alt="Web Admin dashboard">
+</p>
+
+### 👤 Dezenvolvedór · Developer
+
+**Jaime Barreto** · [Portfóliu](https://jaimebarreto82dev-eng.github.io/) · [LinkedIn](https://www.linkedin.com/in/jaime-barreto82/) · jaimebarreto82.dev@gmail.com
+
+<sub>Repozitóriu ne'e iha website no download APK. Kódigu app la públiku. · This repository holds the website and APK download; the app source code is not public.</sub>
